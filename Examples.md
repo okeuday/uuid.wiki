@@ -1,4 +1,4 @@
-Basic usage# 
+## Basic Usage 
 
     %% Seed
     quickrand:seed(),
